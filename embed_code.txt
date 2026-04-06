@@ -1,0 +1,9 @@
+Video URL:
+https://lasunfarsa432.github.io/player/?list=https://raw.githubusercontent.com/lasunfarsa432/35a2d884fc0b96cb/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://lasunfarsa432.github.io/player/?list=https://raw.githubusercontent.com/lasunfarsa432/35a2d884fc0b96cb/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/6ab86404c5a7392aec734420de28306b.ass
+  - eng (TheDNK): https://user-images.dizzyhost.tech/subtitles/7a20974dd801780b2db8364ee8e18834.srt
